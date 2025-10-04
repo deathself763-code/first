@@ -1,0 +1,14 @@
+C:\Users\iTech\source\repos\firstt\firstt\bin\Debug\net8.0\firstt.exe
+C:\Users\iTech\source\repos\firstt\firstt\bin\Debug\net8.0\firstt.deps.json
+C:\Users\iTech\source\repos\firstt\firstt\bin\Debug\net8.0\firstt.runtimeconfig.json
+C:\Users\iTech\source\repos\firstt\firstt\bin\Debug\net8.0\firstt.dll
+C:\Users\iTech\source\repos\firstt\firstt\bin\Debug\net8.0\firstt.pdb
+C:\Users\iTech\source\repos\firstt\firstt\obj\Debug\net8.0\firstt.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\iTech\source\repos\firstt\firstt\obj\Debug\net8.0\firstt.AssemblyInfoInputs.cache
+C:\Users\iTech\source\repos\firstt\firstt\obj\Debug\net8.0\firstt.AssemblyInfo.cs
+C:\Users\iTech\source\repos\firstt\firstt\obj\Debug\net8.0\firstt.csproj.CoreCompileInputs.cache
+C:\Users\iTech\source\repos\firstt\firstt\obj\Debug\net8.0\firstt.dll
+C:\Users\iTech\source\repos\firstt\firstt\obj\Debug\net8.0\refint\firstt.dll
+C:\Users\iTech\source\repos\firstt\firstt\obj\Debug\net8.0\firstt.pdb
+C:\Users\iTech\source\repos\firstt\firstt\obj\Debug\net8.0\firstt.genruntimeconfig.cache
+C:\Users\iTech\source\repos\firstt\firstt\obj\Debug\net8.0\ref\firstt.dll
